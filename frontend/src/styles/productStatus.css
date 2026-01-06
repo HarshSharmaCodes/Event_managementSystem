@@ -1,0 +1,65 @@
+.ps-container {
+  min-height: 100vh;
+  background-color: #d9d9d9;
+  padding: 30px;
+}
+
+/* Title */
+.ps-title {
+  background-color: #4a74c9;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  width: 350px;
+  margin: 0 auto 30px auto;
+  border-radius: 8px;
+}
+
+/* Top bar */
+.ps-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.ps-btn {
+  background-color: #4a74c9;
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Header & row */
+.ps-header,
+.ps-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.ps-header div {
+  background-color: #4a74c9;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.ps-row div {
+  background-color: #4a74c9;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+/* Action buttons */
+.action-btn {
+  background-color: white;
+  border: 2px solid #6fd14f;
+  padding: 8px 15px;
+  cursor: pointer;
+}

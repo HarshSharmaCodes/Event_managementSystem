@@ -1,0 +1,63 @@
+.vp-container {
+  min-height: 100vh;
+  background-color: #d9d9d9;
+  padding: 20px;
+}
+
+/* Top bar */
+.vp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.outline-btn {
+  padding: 10px 30px;
+  background-color: white;
+  border: 2px solid #6fd14f;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.vendor-title {
+  background-color: #4a74c9;
+  color: white;
+  padding: 12px 50px;
+  border-radius: 8px;
+}
+
+/* Products label */
+.products-label {
+  background-color: #4a74c9;
+  color: white;
+  padding: 10px 40px;
+  width: fit-content;
+  margin: 40px 0;
+  border-radius: 8px;
+}
+
+/* Product cards */
+.vp-cards {
+  display: flex;
+  justify-content: space-around;
+}
+
+.vp-card {
+  background-color: #4a74c9;
+  color: white;
+  width: 200px;
+  height: 260px;
+  border-radius: 25px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.add-cart {
+  background-color: white;
+  border: 2px solid #6fd14f;
+  padding: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,65 @@
+.update-container {
+  min-height: 100vh;
+  background-color: #d9d9d9;
+  padding: 30px;
+}
+
+/* Top bar */
+.update-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.update-top button {
+  background-color: #4a74c9;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Update box */
+.update-box {
+  background-color: #4a74c9;
+  color: white;
+  width: 450px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 25px;
+}
+
+.update-box h3 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Radio rows */
+.radio-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.radio-row span {
+  background-color: #8bb6e8;
+  padding: 8px 20px;
+  border-radius: 6px;
+}
+
+/* Update button */
+.update-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 50px;
+  background-color: #4a74c9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.update-btn:hover {
+  background-color: #355b96;
+}

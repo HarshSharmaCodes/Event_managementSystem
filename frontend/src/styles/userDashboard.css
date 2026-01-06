@@ -1,0 +1,76 @@
+.user-container {
+  height: 100vh;
+  background-color: #d9d9d9;
+}
+
+/* Header */
+.user-header {
+  background-color: #4a74c9;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Main content */
+.user-content {
+  display: flex;
+  padding: 40px;
+  gap: 60px;
+}
+
+/* Category dropdown */
+.category-box {
+  background-color: #b5d1f0;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.category-box h4 {
+  margin-bottom: 10px;
+}
+
+.category-box select {
+  width: 100%;
+  padding: 10px;
+}
+
+/* Buttons */
+.user-actions {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.user-btn {
+  padding: 15px 30px;
+  background-color: #4a74c9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.user-btn:hover {
+  background-color: #355b96;
+}
+
+/* Logout */
+.logout-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.logout-btn {
+  padding: 12px 40px;
+  background-color: #4a74c9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #355b96;
+}

@@ -1,0 +1,41 @@
+.vendor-container {
+  height: 100vh;
+  background-color: #4a74c9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Welcome box */
+.welcome-box {
+  background-color: #d9d9d9;
+  width: 60%;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 60px;
+}
+
+.welcome-box h2,
+.welcome-box h3 {
+  margin: 0;
+}
+
+/* Buttons */
+.button-row {
+  display: flex;
+  gap: 25px;
+}
+
+.vendor-btn {
+  padding: 15px 25px;
+  background-color: #d9d9d9;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.vendor-btn:hover {
+  background-color: #c1c1c1;
+}

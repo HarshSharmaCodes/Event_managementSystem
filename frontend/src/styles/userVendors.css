@@ -1,0 +1,56 @@
+.vendors-container {
+  height: 100vh;
+  background-color: #d9d9d9;
+  padding: 20px;
+}
+
+/* Top bar */
+.vendors-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.outline-btn {
+  padding: 10px 30px;
+  background-color: white;
+  border: 2px solid #6fd14f;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.category-title {
+  background-color: #4a74c9;
+  color: white;
+  padding: 12px 60px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+/* Vendor cards */
+.vendor-cards {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+}
+
+.vendor-card {
+  background-color: #4a74c9;
+  color: white;
+  width: 200px;
+  height: 260px;
+  border-radius: 25px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.shop-btn {
+  background-color: white;
+  border: 2px solid #6fd14f;
+  padding: 8px;
+  cursor: pointer;
+}
